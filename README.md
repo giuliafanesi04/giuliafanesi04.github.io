@@ -8,21 +8,19 @@ I'm currently learning how to develop a web page. The following links provide an
 
 ## My Web Communication Projects
 
-### Class Repository
-[Learn Web](https://github.com/ale66/learn-web)
-The main repository for the course, containing learning materials, exercises and resources provided by the professor. 
+### [Learn Web](https://github.com/ale66/learn-web)
+It is the main repository for the course, containing learning materials, exercises and resources provided by the professor. 
 
-### Class Playground
-[Learn Web Playground 2026–27](https://github.com/ale66/learn-web-playground-2026-27)
-It's a shared repository containing the web development projects created by all the students in the class. It allows us to explore each other's work and follow the projects developed throughout the course. 
+### [Learn Web Playground 2026–27](https://github.com/ale66/learn-web-playground-2026-27)
+Is a shared repository containing the web development projects created by all the students in the class. It allows us to explore each other's work and follow the projects developed throughout the course. 
 
-### Refactoring Project
-[My Refactoring Project](https://github.com/ale66/learn-web-playground-2026-27/tree/main/essays/giuliafanesi04)
-A project focused on refactoring and improving our university web page, applying the principles of web development and responsive design. 
+### [MA COM](https://github.com/ale66/learn-web-playground-2026-27/tree/main/essays/giuliafanesi04)
+Is my refactoring project focused on improving our Master's course web page, applying the principles of web development and responsive design. 
 
 ### Our Campus 
 A glimpse of the Faculty of Political, Economic and Social Sciences campus in Via Conservatorio, 7. 
 
-[The Conservatorio Campus](./imgs/dipartimento.jpg)
+![The Conservatorio Campus](./imgs/dipartimento.jpg) 
+
 
 
